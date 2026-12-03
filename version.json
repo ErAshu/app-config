@@ -104,6 +104,19 @@
       "message": "A new version of Hey PDF is available. Download it to get the latest features.",
       "privacyURL": "https://genzlogic.github.io/heypdf/privacy.html",
       "tncURl": "https://genzlogic.github.io/heypdf/terms.html"
+    } ,
+    "com.mobileappbucket.voicerecorder": {
+      "minimumVersionAndroid": "1.0",
+      "latestVersionAndroid": "1.0",
+      "appStoreId": "6837716832",
+      "minimumVersionIOS": "1.0",
+      "latestVersionIOS": "1.0",      
+      "supportEmail": "mobileappbucket@gmail.com",
+      "feedbackSubject": "Feedback on Voice Recorder App",
+      "feedbackBody": "Hi Voice Recorder team,\nI’d like to share some feedback about the app:",
+      "message": "A new version of Voice Recorder is available. Download it to get the latest features.",
+      "privacyURL": "https://genzlogic.github.io/AudioRecording/privacy.html",
+      "tncURl": "https://genzlogic.github.io/AudioRecording/terms.html"
     } 
   }
 }
