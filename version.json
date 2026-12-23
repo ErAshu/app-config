@@ -141,8 +141,8 @@
       "feedbackSubject": "Feedback on Lumi Game App",
       "feedbackBody": "Hi Lumi team,\nI’d like to share some feedback about the app:",
       "message": "A new version of Lumi is available. Download it to get the latest features.",
-      "privacyURL": "https://genzlogic.github.io/AudioRecording/privacy.html",
-      "tncURl": "https://genzlogic.github.io/AudioRecording/terms.html"
+      "privacyURL": "https://genzlogic.github.io/lumigame/privacy.html",
+      "tncURl": "https://genzlogic.github.io/lumigame/terms.html"
     } 
   }
 }
