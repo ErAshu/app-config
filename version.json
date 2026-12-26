@@ -143,6 +143,19 @@
       "message": "A new version of Lumi is available. Download it to get the latest features.",
       "privacyURL": "https://genzlogic.github.io/lumigame/privacy.html",
       "tncURl": "https://genzlogic.github.io/lumigame/terms.html"
+    } ,
+    "com.mobileappbucket.gpsAlarm": {
+      "minimumVersionAndroid": "1.0",
+      "latestVersionAndroid": "1.0",
+      "appStoreId": "6851304584",
+      "minimumVersionIOS": "1.0",
+      "latestVersionIOS": "1.0",      
+      "supportEmail": "mobileappbucket@gmail.com",
+      "feedbackSubject": "Feedback on Gps Alarm App",
+      "feedbackBody": "Hi Gps Alarm team,\nI’d like to share some feedback about the app:",
+      "message": "A new version of Gps Alarm is available. Download it to get the latest features.",
+      "privacyURL": "https://genzlogic.github.io/lumigame/privacy.html",
+      "tncURl": "https://genzlogic.github.io/lumigame/terms.html"
     } 
   }
 }
