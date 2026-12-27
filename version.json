@@ -167,8 +167,8 @@
       "feedbackSubject": "Feedback on Block Puzzle Game App",
       "feedbackBody": "Hi Block Puzzle team,\nI’d like to share some feedback about the app:",
       "message": "A new version of Block Puzzle is available. Download it to get the latest features.",
-      "privacyURL": "https://genzlogic.github.io/lumigame/privacy.html",
-      "tncURl": "https://genzlogic.github.io/lumigame/terms.html"
+      "privacyURL": "https://genzlogic.github.io/apps/block-puzzle/privacy/",
+      "tncURl": "https://genzlogic.github.io/apps/block-puzzle/terms/"
     } 
   }
 }
