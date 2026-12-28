@@ -89,8 +89,8 @@
       "feedbackSubject": "Feedback on Ticket Wallet App",
       "feedbackBody": "Hi Ticket Wallet team,\nI’d like to share some feedback about the app:",
       "message": "A new version of Ticket Wallet is available. Download it to get the latest features.",
-      "privacyURL": "https://genzlogic.github.io/privacy/focuslock/",
-      "tncURl": ""
+      "privacyURL": "https://genzlogic.github.io/apps/ticket-wallet/privacy/",
+      "tncURl": "https://genzlogic.github.io/apps/ticket-wallet/terms/"
     },
     "com.mobileappbucket.heypdf": {
       "minimumVersionAndroid": "1.0",
