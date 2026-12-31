@@ -5,13 +5,19 @@
       "latestVersion": "1.0.3",
       "appStoreId": "6804588971",
       "appStoreIds": "REPLACE_WITH_MERGEREALMS_APPSTORE_ID",
-      "message": "A new version of MergeRealms is available."
+      "message": "A new version of MergeRealms is available.",
+      "privacyURL": "https://github.com/ErAshu/app-config/blob/main/Privacy%20Policy.md",
+      "tncURl": "https://github.com/ErAshu/app-config/blob/main/Privacy%20Policy.md",
+      "websiteURl": "https://genzlogic.github.io/apps/merge-realms/"
     },
     "com.mobileappbucket.Numblix": {
       "minimumVersion": "1.0.1",
       "latestVersion": "1.0.1",
       "appStoreId": "6804779153",
-      "message": "A new version of Numblix is available."
+      "message": "A new version of Numblix is available.",
+      "privacyURL": "https://erashu.github.io/numblix-privacy/",
+      "tncURl": "https://erashu.github.io/numblix-privacy/",
+      "websiteURl": "https://genzlogic.github.io/apps/numblix/"
     },
     "com.mobileappbucket.Scanora": {
       "minimumVersion": "1.1.1",
@@ -20,7 +26,10 @@
       "supportEmail": "mobileappbucket@gmail.com",
       "feedbackSubject": "Feedback on Scanora",
       "feedbackBody": "Hi Scanora team,\nI’d like to share some feedback about the app:",
-      "message": "A new version of Scanora is available. Download it to get the latest features."
+      "message": "A new version of Scanora is available. Download it to get the latest features.",
+      "privacyURL": "https://genzlogic.github.io/Scanora/privacy.html",
+      "tncURl": "https://genzlogic.github.io/Scanora/privacy.html",
+      "websiteURl": "https://genzlogic.github.io/Scanora/"
     },
     "com.mobileappbucket.mypgrent": {
       "minimumVersionAndroid": "1.0",
@@ -31,7 +40,10 @@
       "supportEmail": "mobileappbucket@gmail.com",
       "feedbackSubject": "Feedback on MyPgRent",
       "feedbackBody": "Hi MyPgRent team,\nI’d like to share some feedback about the app:",
-      "message": "A new version of MyPgRent is available. Download it to get the latest features."
+      "message": "A new version of MyPgRent is available. Download it to get the latest features.",
+      "privacyURL": "https://genzlogic.github.io/myPgRent/privacy.html",
+      "tncURl": "https://genzlogic.github.io/myPgRent/privacy.html",
+      "websiteURl": "https://genzlogic.github.io/myPgRent/"
     },
     "com.mobileappbucket.bdayBell": {
       "minimumVersionAndroid": "1.0",
@@ -42,7 +54,10 @@
       "supportEmail": "mobileappbucket@gmail.com",
       "feedbackSubject": "Feedback on BDayBell",
       "feedbackBody": "Hi BDayBell team,\nI’d like to share some feedback about the app:",
-      "message": "A new version of BDayBell is available. Download it to get the latest features."
+      "message": "A new version of BDayBell is available. Download it to get the latest features.",
+      "privacyURL": "https://genzlogic.github.io/BDayBell/privacy.html",
+      "tncURl": "https://genzlogic.github.io/BDayBell/privacy.html",
+      "websiteURl": "https://genzlogic.github.io/BDayBell/"
     },
     "com.mobileappbucket.genzCalc": {
       "minimumVersionAndroid": "1.0",
@@ -53,7 +68,10 @@
       "supportEmail": "mobileappbucket@gmail.com",
       "feedbackSubject": "Feedback on GenzCalc",
       "feedbackBody": "Hi GenzCalc team,\nI’d like to share some feedback about the app:",
-      "message": "A new version of GenzCalc is available. Download it to get the latest features."
+      "message": "A new version of GenzCalc is available. Download it to get the latest features.",
+      "privacyURL": "https://genzlogic.github.io/genzcalc/privacy.html",
+      "tncURl": "https://genzlogic.github.io/genzcalc/privacy.html",
+      "websiteURl": "https://genzlogic.github.io/genzcalc/"
     },
     "com.mobileappbucket.BillAlarm": {
       "minimumVersionAndroid": "1.0",
@@ -64,7 +82,10 @@
       "supportEmail": "mobileappbucket@gmail.com",
       "feedbackSubject": "Feedback on Bill Alarm App",
       "feedbackBody": "Hi BillAlarm team,\nI’d like to share some feedback about the app:",
-      "message": "A new version of BillAlarm is available. Download it to get the latest features."
+      "message": "A new version of BillAlarm is available. Download it to get the latest features.",
+      "privacyURL": "https://genzlogic.github.io/BillAlarm/privacy.html",
+      "tncURl": "https://genzlogic.github.io/BillAlarm/privacy.html",
+      "websiteURl": "https://genzlogic.github.io/BillAlarm/"
     },
     "com.mobileappbucket.FocusLock": {
       "minimumVersionAndroid": "1.0",
@@ -77,7 +98,8 @@
       "feedbackBody": "Hi Focus Lock team,\nI’d like to share some feedback about the app:",
       "message": "A new version of Focus Lock is available. Download it to get the latest features.",
       "privacyURL": "https://genzlogic.github.io/privacy/focuslock/",
-      "tncURl": ""
+      "tncURl": "",
+      "websiteURl": "https://genzlogic.github.io/apps/focuslock/"
     },
     "com.mobileappbucket.Ticket-Wallet": {
       "minimumVersionAndroid": "1.0",
@@ -90,7 +112,8 @@
       "feedbackBody": "Hi Ticket Wallet team,\nI’d like to share some feedback about the app:",
       "message": "A new version of Ticket Wallet is available. Download it to get the latest features.",
       "privacyURL": "https://genzlogic.github.io/ticketwalletwebsite/privacy.html",
-      "tncURl": "https://genzlogic.github.io/ticketwalletwebsite/terms.html"
+      "tncURl": "https://genzlogic.github.io/ticketwalletwebsite/terms.html",
+      "websiteURl": "https://genzlogic.github.io/ticketwalletwebsite"
     },
     "com.mobileappbucket.heypdf": {
       "minimumVersionAndroid": "1.0",
@@ -103,7 +126,8 @@
       "feedbackBody": "Hi Hey PDF team,\nI’d like to share some feedback about the app:",
       "message": "A new version of Hey PDF is available. Download it to get the latest features.",
       "privacyURL": "https://genzlogic.github.io/heypdf/privacy.html",
-      "tncURl": "https://genzlogic.github.io/heypdf/terms.html"
+      "tncURl": "https://genzlogic.github.io/heypdf/terms.html",
+      "websiteURl": "https://genzlogic.github.io/heypdf"
     } ,
     "com.mobileappbucket.voicerecorder": {
       "minimumVersionAndroid": "1.0",
@@ -116,7 +140,8 @@
       "feedbackBody": "Hi Voice Recorder team,\nI’d like to share some feedback about the app:",
       "message": "A new version of Voice Recorder is available. Download it to get the latest features.",
       "privacyURL": "https://genzlogic.github.io/AudioRecording/privacy.html",
-      "tncURl": "https://genzlogic.github.io/AudioRecording/terms.html"
+      "tncURl": "https://genzlogic.github.io/AudioRecording/terms.html",
+      "websiteURl": "https://genzlogic.github.io/AudioRecording"
     } ,
     "com.mobileappbucket.speedometer": {
       "minimumVersionAndroid": "1.0",
@@ -129,7 +154,8 @@
       "feedbackBody": "Hi GPS Speedometer team,\nI’d like to share some feedback about the app:",
       "message": "A new version of GPS Speedometer is available. Download it to get the latest features.",
       "privacyURL": "https://genzlogic.github.io/GPSSpeedoMeter/privacy.html",
-      "tncURl": "https://genzlogic.github.io/GPSSpeedoMeter/terms.html"
+      "tncURl": "https://genzlogic.github.io/GPSSpeedoMeter/terms.html",
+      "websiteURl": "https://genzlogic.github.io/GPSSpeedoMeter"
     } ,
     "com.mobileappbucket.lumi": {
       "minimumVersionAndroid": "1.0",
@@ -142,7 +168,8 @@
       "feedbackBody": "Hi Lumi team,\nI’d like to share some feedback about the app:",
       "message": "A new version of Lumi is available. Download it to get the latest features.",
       "privacyURL": "https://genzlogic.github.io/lumigame/privacy.html",
-      "tncURl": "https://genzlogic.github.io/lumigame/terms.html"
+      "tncURl": "https://genzlogic.github.io/lumigame/terms.html",
+      "websiteURl": "https://genzlogic.github.io/lumigame"
     } ,
     "com.mobileappbucket.gpsAlarm": {
       "minimumVersionAndroid": "1.0",
@@ -155,7 +182,8 @@
       "feedbackBody": "Hi Gps Alarm team,\nI’d like to share some feedback about the app:",
       "message": "A new version of Gps Alarm is available. Download it to get the latest features.",
       "privacyURL": "https://genzlogic.github.io/gpsAlarmWebsite/privacy.html",
-      "tncURl": "https://genzlogic.github.io/gpsAlarmWebsite/terms.html"
+      "tncURl": "https://genzlogic.github.io/gpsAlarmWebsite/terms.html",
+      "websiteURl": "https://genzlogic.github.io/gpsAlarmWebsite"
     },
     "com.mobileappbucket.blockPuzzle": {
       "minimumVersionAndroid": "1.0",
@@ -168,7 +196,8 @@
       "feedbackBody": "Hi Block Puzzle team,\nI’d like to share some feedback about the app:",
       "message": "A new version of Block Puzzle is available. Download it to get the latest features.",
       "privacyURL": "https://genzlogic.github.io/blockpuzzlewebsite/privacy.html",
-      "tncURl": "https://genzlogic.github.io/blockpuzzlewebsite/terms.html"
+      "tncURl": "https://genzlogic.github.io/blockpuzzlewebsite/terms.html",
+      "websiteURl": "https://genzlogic.github.io/blockpuzzlewebsite"
     },
     "com.mobileappbucket.cubesort": {
       "minimumVersionAndroid": "1.0",
@@ -182,7 +211,7 @@
       "message": "A new version of Cube Sort is available. Download it to get the latest features.",
       "privacyURL": "https://genzlogic.github.io/cubesortwebsite/privacy.html",
       "tncURl": "https://genzlogic.github.io/cubesortwebsite/terms.html",
-      "websiteURl": "https://genzlogic.github.io/cubesortwebsite",
+      "websiteURl": "https://genzlogic.github.io/cubesortwebsite"
     } 
   }
 }
