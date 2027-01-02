@@ -212,6 +212,20 @@
       "privacyURL": "https://genzlogic.github.io/cubesortwebsite/privacy.html",
       "tncURl": "https://genzlogic.github.io/cubesortwebsite/terms.html",
       "websiteURl": "https://genzlogic.github.io/cubesortwebsite"
-    } 
+    },
+    "com.mobileappbucket.boltmaster": {
+      "minimumVersionAndroid": "1.0",
+      "latestVersionAndroid": "1.0",
+      "appStoreId": "6855345535",
+      "minimumVersionIOS": "1.0",
+      "latestVersionIOS": "1.0",      
+      "supportEmail": "mobileappbucket@gmail.com",
+      "feedbackSubject": "Feedback on Bolt Master Game App",
+      "feedbackBody": "Hi Bolt Master team,\nI’d like to share some feedback about the app:",
+      "message": "A new version of Bolt Master is available. Download it to get the latest features.",
+      "privacyURL": "https://genzlogic.github.io/boltmasterwebsite/privacy.html",
+      "tncURl": "https://genzlogic.github.io/boltmasterwebsite/terms.html",
+      "websiteURl": "https://genzlogic.github.io/boltmasterwebsite/"
+    }
   }
 }
